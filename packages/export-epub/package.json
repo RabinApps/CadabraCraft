@@ -14,7 +14,7 @@
   "dependencies": {
     "@cadabracraft/format": "workspace:*",
     "@cadabracraft/shared": "workspace:*",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "devDependencies": {
     "@cadabracraft/templates": "workspace:*",
