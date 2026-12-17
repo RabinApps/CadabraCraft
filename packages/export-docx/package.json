@@ -13,13 +13,13 @@
   "dependencies": {
     "@cadabracraft/format": "workspace:*",
     "@cadabracraft/shared": "workspace:*",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "devDependencies": {
     "@cadabracraft/editor-schema": "workspace:*",
     "@cadabracraft/import-docx": "workspace:*",
-    "@tiptap/core": "^3.34.0",
-    "@tiptap/pm": "^3.34.0",
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/pm": "^3.35.2",
     "fast-xml-parser": "^5.12.1"
   }
 }
